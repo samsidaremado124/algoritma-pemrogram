@@ -1,0 +1,1 @@
+pseudocode Total_pembayaran, ( ALGORITMA, DEKLARASI, dan DESKRIPSI menggunakan harga_satuan, jumlah_barang, biyaya_layanan, subtotal, dan total).
